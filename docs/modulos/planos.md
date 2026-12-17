@@ -34,4 +34,13 @@ Una biblioteca compartida de planos con un visor pensado para imágenes muy gran
 - La biblioteca de planos reales del proyecto vive aquí, con respaldo diario verificado.
 
 ## Capturas
-[Pendiente: capturas con datos ficticios]
+*Planos ficticios dibujados para esta vitrina; el módulo real guarda los planos del proyecto.*
+
+**Biblioteca**: cada plano con su miniatura, resolución, peso, fecha y glosario.
+![Biblioteca de planos](../../img/planos/01-biblioteca.png)
+
+**Visor**: el glosario a la izquierda y el plano a la derecha, cada uno con su propio zoom y giro.
+![Visor con glosario](../../img/planos/03-visor.png)
+
+**Zoom** sobre la imagen original, sin pérdida de calidad.
+![Visor con zoom](../../img/planos/04-visor-zoom.png)
