@@ -36,4 +36,10 @@ Un panel de atrasos que se alimenta con el extracto, y un reporte personal por c
   la secretaría.
 
 ## Capturas
-[Pendiente: capturas con datos ficticios]
+*Extracto ficticio (640 correspondencias, profesionales inventados) con las 27 columnas del formato real.*
+
+**En flujo de especialistas**: indicadores, atraso por tramo, carga por profesional y las más atrasadas con su semáforo.
+![Panel en flujo](../../img/correspondencias/01-flujo.png)
+
+**Esperando a revisores**: quién de la cadena de revisión la tiene (según el estado) y cuánto lleva.
+![Esperando a revisores](../../img/correspondencias/02-revisores.png)
