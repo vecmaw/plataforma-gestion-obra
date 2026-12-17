@@ -46,4 +46,11 @@ programadas, protocolos URI), PyInstaller.
   o con otra numeración.
 
 ## Capturas
-[Pendiente: capturas con datos ficticios]
+*Corpus ficticio de 80 documentos (Word y Excel con anexos), indexado por el propio Buscador. En el corpus real
+cada documento trae además su PDF principal.*
+
+**Búsqueda por nombre**: número, fecha, tipo, carpeta y asunto leídos del nombre de cada documento, con filtros por rango y orden.
+![Búsqueda por nombre](../../img/buscador/01-nombre.png)
+
+**Búsqueda dentro del contenido**: texto completo de todos los archivos del documento (incluidos los anexos), con el fragmento que coincide resaltado y el archivo donde aparece.
+![Búsqueda por contenido](../../img/buscador/02-contenido.png)

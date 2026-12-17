@@ -8,7 +8,12 @@
 qué resultados tuvo. Todas las capturas usan **datos ficticios**. El código fuente no es público;
 puede revisarse bajo solicitud (ver [Contacto](#contacto)).
 
-![Panel de indicadores de Minutas SSO (datos ficticios)](img/minutas-sso/04-indicadores.png)
+![Seis de los módulos de la plataforma (datos ficticios)](img/portada/collage.png)
+
+**Módulos:** [Buscador](docs/modulos/buscador.md) · [Minutas SSO](docs/modulos/minutas-sso.md) ·
+[Protocolos](docs/modulos/protocolos.md) · [Programación Diaria](docs/modulos/programacion-diaria.md) ·
+[Oficios](docs/modulos/oficios.md) · [Planos](docs/modulos/planos.md) ·
+[Correspondencias](docs/modulos/correspondencias.md) · [Arquitectura](docs/arquitectura.md)
 
 ---
 
@@ -25,15 +30,65 @@ puede revisarse bajo solicitud (ver [Contacto](#contacto)).
 
 ## Módulos destacados
 
-| Módulo | Qué resuelve | Tecnologías clave |
-|---|---|---|
-| [Buscador documental](docs/modulos/buscador.md) | Búsqueda de texto completo en miles de documentos y anexos, con dos motores réplica en el servidor | Python, SQLite, PyMuPDF, HTTPS propio |
-| [Minutas de Seguridad (SSO)](docs/modulos/minutas-sso.md) | Minutas de terreno con hallazgos, fotos con sello, IA que clasifica contra procedimientos, indicadores y PDF | Python, IA (LLM), ECharts, cámara web |
-| [Protocolos de Calidad](docs/modulos/protocolos.md) | KPI semanales de fichas de calidad a partir de Excel del contratista, panel y reporte PDF | Python, ECharts, generación de PDF |
-| [Programación Diaria](docs/modulos/programacion-diaria.md) | Marcado colaborativo del programa diario en tablet, sin red, con indicadores | PWA offline, sincronización |
-| [Oficios](docs/modulos/oficios.md) | Redacción de oficios formales que genera un .docx idéntico al formato oficial | Python, generación de Word |
-| [Planos](docs/modulos/planos.md) | Biblioteca de planos con visor (zoom, giro, recorte) y glosario | JavaScript, Canvas |
-| [Correspondencias](docs/modulos/correspondencias.md) | Registro de correspondencia y reporte semanal automático por correo | Python, SMTP, PDF |
+Haz clic en cualquier módulo para ver qué problema resuelve, cómo está construido y más capturas.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/modulos/buscador.md"><img src="img/portada/buscador.png" alt="Buscador documental"></a><br>
+<b><a href="docs/modulos/buscador.md">Buscador documental</a></b><br>
+Búsqueda de texto completo en miles de documentos y anexos, con dos motores réplica en el servidor.<br>
+<sub>Python · SQLite FTS · PyMuPDF · HTTPS propio</sub>
+</td>
+<td width="50%" valign="top">
+<a href="docs/modulos/minutas-sso.md"><img src="img/portada/minutas-sso.png" alt="Minutas de Seguridad"></a><br>
+<b><a href="docs/modulos/minutas-sso.md">Minutas de Seguridad (SSO)</a></b><br>
+Minutas de terreno con hallazgos, fotos con sello, IA que clasifica contra procedimientos, indicadores y PDF.<br>
+<sub>Python · IA (LLM) · ECharts · cámara web</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/modulos/protocolos.md"><img src="img/portada/protocolos.png" alt="Protocolos de Calidad"></a><br>
+<b><a href="docs/modulos/protocolos.md">Protocolos de Calidad</a></b><br>
+KPI semanales de fichas de calidad a partir de los Excel del contratista, con panel y reporte PDF.<br>
+<sub>Python · ECharts · generación de PDF</sub>
+</td>
+<td width="50%" valign="top">
+<a href="docs/modulos/programacion-diaria.md"><img src="img/portada/programacion-diaria.png" alt="Programación Diaria"></a><br>
+<b><a href="docs/modulos/programacion-diaria.md">Programación Diaria</a></b><br>
+Marcado colaborativo del programa diario de inspecciones en tablet, sin red, con indicadores.<br>
+<sub>PWA offline · sincronización · ECharts</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/modulos/oficios.md"><img src="img/portada/oficios.png" alt="Oficios"></a><br>
+<b><a href="docs/modulos/oficios.md">Oficios</a></b><br>
+Redacción de oficios formales precargados desde la correspondencia, que genera un Word idéntico al formato oficial.<br>
+<sub>Python · generación de Word (OOXML)</sub>
+</td>
+<td width="50%" valign="top">
+<a href="docs/modulos/correspondencias.md"><img src="img/portada/correspondencias.png" alt="Correspondencias"></a><br>
+<b><a href="docs/modulos/correspondencias.md">Correspondencias</a></b><br>
+Panel de pendientes y atrasos de la correspondencia, con reporte semanal automático por correo.<br>
+<sub>Python · SMTP · PDF</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/modulos/planos.md"><img src="img/portada/planos.png" alt="Planos"></a><br>
+<b><a href="docs/modulos/planos.md">Planos</a></b><br>
+Biblioteca de planos con visor (zoom, giro, recorte) y glosario al lado.<br>
+<sub>JavaScript · Canvas</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="docs/arquitectura.md">Arquitectura</a></b><br>
+Cómo se conectan los módulos: servidor propio, orquestador de servicios, inicio de sesión único,
+entorno DEV → producción con pruebas y auditoría, y respaldos diarios.
+</td>
+</tr>
+</table>
 
 Más módulos: Organigrama y gestión de profesionales, Identidad y usuarios (inicio de sesión
 único), Licencias, Proteger documento (Word/PDF con clave), Generador de firmas, Directorio,
