@@ -38,4 +38,13 @@ en vivo cuando vuelve la conexión.
 - Reemplazó la columna manual del Excel por un registro con autor, hora e indicadores.
 
 ## Capturas
-[Pendiente: capturas con datos ficticios]
+*Programación ficticia (241 inspecciones, 5 inspectores inventados) cargada desde un Excel con el formato real.*
+
+**Programación del día**: cada inspección con su horario, partida, ejes, nivel y protocolo, y un toque por estado.
+![Programación del día](../../img/programacion-diaria/01-programacion.png)
+
+**Marcar**: con las iniciales de quien inspecciona y un comentario opcional; funciona sin red.
+![Diálogo de marca](../../img/programacion-diaria/02-marcar.png)
+
+**Indicadores**: revisadas, resultado por día, tabla de calor por familia de partida y carga por persona.
+![Indicadores](../../img/programacion-diaria/03-indicadores.png)
