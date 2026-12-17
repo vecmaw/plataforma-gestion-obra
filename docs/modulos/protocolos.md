@@ -39,4 +39,21 @@ Un panel de indicadores que se alimenta con la carga semanal de los Excel.
 - Más de 10 versiones en producción, ajustadas según lo que pedía la jefatura.
 
 ## Capturas
-[Pendiente: capturas con datos ficticios]
+*Datos ficticios: 8 subproyectos y unos 800 protocolos generados con el mismo formato que el extracto real.*
+
+**Mando**: la cola de protocolos mes a mes, el histórico y la salud del proceso con semáforos.
+![Panel de mando](../../img/protocolos/01-mando.png)
+
+**Gestión de la consultoría**: a quién le toca actuar en cada protocolo abierto, el historial de lo que
+pedimos corregir y la carga por profesional.
+![Gestión de la consultoría](../../img/protocolos/02-consultoria.png)
+
+**Protocolos para actuar**: los abiertos, ordenados por días sin movimiento, con exportación a Excel.
+![Lista de protocolos para actuar](../../img/protocolos/04-protocolos.png)
+
+**Ficha de un protocolo**: la conversación completa entre la constructora y la inspección, con la
+intención de cada observación reconocida por reglas de texto.
+![Ficha de un protocolo](../../img/protocolos/05-ficha.png)
+
+**Análisis**: qué se observa más, agrupado por categoría y por observaciones repetidas.
+![Análisis de observaciones](../../img/protocolos/06-analisis.png)
