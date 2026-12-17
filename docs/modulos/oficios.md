@@ -37,4 +37,14 @@ documental de la institución.
 - Diseño documentado de punta a punta: análisis, decisiones (ADR) y guía de uso.
 
 ## Capturas
-[Pendiente: capturas con datos ficticios]
+*Datos, membrete y logos ficticios: el módulo real usa el formato institucional del mandante.*
+
+**Precarga desde la providencia**: con el N° de providencia, el módulo lee el extracto y propone serie, destinatario, antecedentes e iniciales, y avisa lo que hay que revisar.
+![Precarga desde la providencia](../../img/oficios/01-precarga.png)
+
+**Formulario**: cabecera, remitente y destinatario, cuerpo con formato, firma y distribución, con ayuda de directorios.
+![Formulario del oficio](../../img/oficios/02-formulario.png)
+
+**El Word generado**, con el mismo formato del oficio oficial.
+<img src="../../img/oficios/03-word.png" alt="Oficio generado en Word" width="600">
+
